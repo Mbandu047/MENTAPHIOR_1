@@ -72,3 +72,4 @@ To rebuild the Python environment later:
 - The calendar publisher and new UI changes must be restarted/reloaded after updating the source. The EA is not auto-installed or attached to MT5 by the dashboard.
 - For this running copy, the Python bridge uses port 4181 and the dashboard uses port 4173. To start them in VS Code terminals: `$env:MENTAPHOR_MT5_PORT='4181'; .\.venv\Scripts\python.exe mt5_bridge.py` and `$env:PORT='4173'; $env:MENTAPHOR_MT5_BRIDGE_URL='http://127.0.0.1:4181'; node server.js`.
 
+
