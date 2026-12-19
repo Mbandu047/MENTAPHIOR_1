@@ -1,0 +1,8 @@
+{
+  "name": "mentaphior-solutions",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first trading operations dashboard foundation",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}

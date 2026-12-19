@@ -1,0 +1,149 @@
+/* Mentaphior Solutions investor presentation theme: clear section identity, restrained surfaces. */
+:root {
+  --brand-accent: #25a991;
+  --section-analysis: #35c3af;
+  --section-assistant: #a89aec;
+  --section-confluence: #75aef0;
+  --section-performance: #e4bb62;
+  --section-risk: #ee9675;
+  --section-journal: #6ebbd8;
+  --section-calendar: #e29a76;
+  --section-markets: #76c28e;
+  --section-options: #bc98e4;
+  --section-fundamentals: #8fb5d4;
+  --section-psychology: #e58fa2;
+  --section-coach: #91a6f2;
+  --section-reports: #68c4c5;
+  --section-accounts: #c0c879;
+  --section-email: #d492c8;
+  --section-mobile: #90bdb4;
+  --section-settings: #b2bfce;
+  --section-news: #ddb66a;
+}
+
+html[data-theme="light"] {
+  --section-analysis: #087f73;
+  --section-assistant: #6856ad;
+  --section-confluence: #316db3;
+  --section-performance: #936611;
+  --section-risk: #ae5137;
+  --section-journal: #287e9d;
+  --section-calendar: #a75d38;
+  --section-markets: #367a4b;
+  --section-options: #7650a5;
+  --section-fundamentals: #486c89;
+  --section-psychology: #a34761;
+  --section-coach: #4d63ac;
+  --section-reports: #2d777b;
+  --section-accounts: #68712b;
+  --section-email: #8b4c7e;
+  --section-mobile: #477a70;
+  --section-settings: #586a7e;
+  --section-news: #87621a;
+}
+
+.content { max-width: 1580px; padding-top: 28px; }
+.welcome-row { padding: 5px 2px 16px; }
+.welcome-row h1 { letter-spacing: -.035em !important; }
+.connection-banner { border-radius: 10px !important; }
+
+/* A quiet accent rail and tinted header give each workspace its own visual cue. */
+html[data-theme] .content .panel {
+  --section-accent: var(--brand-accent);
+  position: relative;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--section-accent) 27%, var(--line)) !important;
+  border-top: 3px solid var(--section-accent) !important;
+  border-radius: 10px !important;
+  background: linear-gradient(112deg,
+    color-mix(in srgb, var(--section-accent) 8%, var(--panel)) 0%,
+    var(--panel) 36%) !important;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, .09) !important;
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+html[data-theme] .content .panel:hover {
+  border-color: color-mix(in srgb, var(--section-accent) 43%, var(--line)) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .13) !important;
+}
+.content .panel .panel-head {
+  padding: 0 0 12px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid color-mix(in srgb, var(--section-accent) 22%, var(--line));
+}
+.content .panel .panel-head h2 { color: var(--section-accent) !important; }
+.content .panel .panel-head p { max-width: 72ch; }
+
+#analysis { --section-accent: var(--section-analysis); }
+#deriv-home { --section-accent: var(--brand-accent); }
+#ict-framework { --section-accent: var(--section-confluence); }
+#chart-studio { --section-accent: var(--section-journal); }
+#trading-tools { --section-accent: var(--section-markets); }
+#live { --section-accent: var(--section-risk); }
+#assistant { --section-accent: var(--section-assistant); }
+#confluence-checklist { --section-accent: var(--section-confluence); }
+#performance { --section-accent: var(--section-performance); }
+#risk { --section-accent: var(--section-risk); }
+#journal { --section-accent: var(--section-journal); }
+#calendar { --section-accent: var(--section-calendar); }
+#markets { --section-accent: var(--section-markets); }
+#options { --section-accent: var(--section-options); }
+#fundamentals { --section-accent: var(--section-fundamentals); }
+#psychology { --section-accent: var(--section-psychology); }
+#coach { --section-accent: var(--section-coach); }
+#reports { --section-accent: var(--section-reports); }
+#accounts { --section-accent: var(--section-accounts); }
+#email { --section-accent: var(--section-email); }
+#mobile { --section-accent: var(--section-mobile); }
+#settings { --section-accent: var(--section-settings); }
+#news-engine { --section-accent: var(--section-news); }
+
+/* Navigation repeats the same section colors for fast orientation. */
+.nav-item[href="#analysis"] { --nav-accent: var(--section-analysis); }
+.nav-item[href="#assistant"] { --nav-accent: var(--section-assistant); }
+.nav-item[href="#confluence-checklist"] { --nav-accent: var(--section-confluence); }
+.nav-item[href="#performance"] { --nav-accent: var(--section-performance); }
+.nav-item[href="#risk"] { --nav-accent: var(--section-risk); }
+.nav-item[href="#journal"] { --nav-accent: var(--section-journal); }
+.nav-item[href="#calendar"] { --nav-accent: var(--section-calendar); }
+.nav-item[href="#markets"] { --nav-accent: var(--section-markets); }
+.nav-item[href="#options"] { --nav-accent: var(--section-options); }
+.nav-item[href="#fundamentals"] { --nav-accent: var(--section-fundamentals); }
+.nav-item[href="#psychology"] { --nav-accent: var(--section-psychology); }
+.nav-item[href="#coach"] { --nav-accent: var(--section-coach); }
+.nav-item[href="#reports"] { --nav-accent: var(--section-reports); }
+.nav-item[href="#accounts"] { --nav-accent: var(--section-accounts); }
+.nav-item[href="#email"] { --nav-accent: var(--section-email); }
+.nav-item[href="#mobile"] { --nav-accent: var(--section-mobile); }
+.nav-item[href="#settings"] { --nav-accent: var(--section-settings); }
+.nav-item[href="#analysis"], .nav-item[href="#assistant"],
+.nav-item[href="#confluence-checklist"], .nav-item[href="#performance"],
+.nav-item[href="#risk"], .nav-item[href="#journal"], .nav-item[href="#calendar"],
+.nav-item[href="#markets"], .nav-item[href="#options"], .nav-item[href="#fundamentals"],
+.nav-item[href="#psychology"], .nav-item[href="#coach"], .nav-item[href="#reports"],
+.nav-item[href="#accounts"], .nav-item[href="#email"], .nav-item[href="#mobile"],
+.nav-item[href="#settings"] { border-left: 2px solid transparent; }
+.nav-item[href="#analysis"] .icon, .nav-item[href="#assistant"] .icon,
+.nav-item[href="#confluence-checklist"] .icon, .nav-item[href="#performance"] .icon,
+.nav-item[href="#risk"] .icon, .nav-item[href="#journal"] .icon,
+.nav-item[href="#calendar"] .icon, .nav-item[href="#markets"] .icon,
+.nav-item[href="#options"] .icon, .nav-item[href="#fundamentals"] .icon,
+.nav-item[href="#psychology"] .icon, .nav-item[href="#coach"] .icon,
+.nav-item[href="#reports"] .icon, .nav-item[href="#accounts"] .icon,
+.nav-item[href="#email"] .icon, .nav-item[href="#mobile"] .icon,
+.nav-item[href="#settings"] .icon { color: var(--nav-accent, currentColor); }
+.nav-item.active { border-left-color: var(--nav-accent, var(--brand-accent)); background: color-mix(in srgb, var(--nav-accent, var(--brand-accent)) 13%, var(--sidebar)); color: var(--nav-accent, var(--brand-accent)); }
+
+.topbar { backdrop-filter: blur(12px); }
+.metric-card, .news-desk-card, .news-engine-kpis article { border-radius: 9px !important; }
+.workspace-pan-hint { margin: 5px 2px 7px; color: var(--muted); font-size: 10px; text-align: right; }
+.workspace-chart-frame canvas { cursor: grab; }
+.workspace-chart-frame canvas:active { cursor: grabbing; }
+.small-button, .outline-button, .theme-toggle, .chart-controls button { border-radius: 7px !important; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 2px solid var(--brand-accent) !important;
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .content { padding-right: 18px; padding-left: 18px; }
+}

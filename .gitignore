@@ -1,0 +1,15 @@
+.python/
+.venv/
+node_modules/
+work/
+tmp/
+data/*.sqlite
+data/*.sqlite-*
+data/screenshots/
+__pycache__/
+.env
+.env.*
+!.env.example
+*.log
+/(Set-ExecutionPolicy
+/npm

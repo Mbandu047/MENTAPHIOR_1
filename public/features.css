@@ -1,0 +1,49 @@
+/* Compact market-terminal presentation inspired by financial quote dashboards. */
+:root{--accent:#13a8c7;--up:#50c89b;--down:#e07870}
+body{font-family:Arial,"Segoe UI",sans-serif;font-size:13px}
+.sidebar{background:#111820;border-right-color:#28343d}
+.brand strong{letter-spacing:.9px}
+.topbar{background:#171d23;border-bottom-color:#303941}
+.chart-panel{padding:13px 15px 10px}
+.chart-controls{flex-wrap:wrap;justify-content:flex-end}
+.chart-controls .small-button{margin-top:0;padding:6px 8px;background:#171e24;border-color:#35414a;color:#c0cbd2}
+#market-chart{height:320px;background:#0c1116;border:1px solid #1f2a32;border-radius:3px}
+.calendar-status,.trade-rule-status{font-size:9px;color:#7c8d98;margin:7px 0}
+.trade-rule-status.blocked{color:#f0a39c}
+.calendar-event{display:grid;grid-template-columns:1fr auto;gap:8px;padding:8px 3px;border-top:1px solid #202a33}
+.calendar-event b,.calendar-event span,.calendar-event small{display:block}
+.calendar-event b{font-size:10px;color:#d9e1e6}
+.calendar-event span,.calendar-event small{font-size:8px;color:#73818c;margin-top:3px}
+.calendar-event>strong{align-self:center;font-size:8px;color:#97a3ad}
+.calendar-event.high>strong{color:#f08d83}.calendar-event.medium>strong{color:#e8bc76}.calendar-event.low>strong{color:#82c6a8}
+.events{max-height:440px;overflow:auto}
+.calendar-setup{margin-top:10px;color:#81909b;font-size:9px}.calendar-setup summary{cursor:pointer;color:#9eb0bb}.calendar-setup p{line-height:1.5}
+.journal-shot{display:block;max-width:260px;max-height:120px;object-fit:contain;object-position:left;border:1px solid #2a3640;border-radius:4px;margin-top:6px}
+.journal-item a{color:#57b6d3;font-size:9px}
+.screenshot-check{flex-direction:row!important;align-items:center}.screenshot-check input{width:auto!important}
+.module-actions input[type=color]{width:40px;height:28px;padding:2px;background:#0c1218;border:1px solid #2a3640;border-radius:4px}
+html[data-theme="light"] .topbar{background:#20272e;color:#f1f4f6}
+html[data-theme="light"] .topbar .crumb{color:#bdc7ce}
+html[data-theme="light"] .topbar .crumb b{color:#fff}
+html[data-theme="light"] #market-chart{background:#fbfcfd;border-color:#d9e1e6}
+html[data-theme="light"] .calendar-event{border-color:#e2e8ec}
+html[data-theme="light"] .calendar-event b{color:#23323c}
+html[data-theme="light"] .chart-controls .small-button{background:#f6f8fa;color:#40515e;border-color:#d3dce3}
+@media(max-width:1000px){.chart-controls{justify-content:flex-start}}
+.analysis-monitor{margin:0 0 13px;border-color:#2b3942}
+.monitor-toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid #202a33}
+.monitor-toolbar>div{display:flex;align-items:center;gap:10px}.monitor-toolbar b{color:#e4edf1;font-size:12px}.monitor-toolbar span,.monitor-toolbar label{font-size:9px;color:#83919c}
+.monitor-toolbar select{background:#0c1218;color:#dce5eb;border:1px solid #2a3640;border-radius:4px;padding:6px;font-size:9px}
+.monitor-toolbar .small-button{margin:0}
+.signal-summary{margin-top:11px;border:1px solid #2b3842;border-radius:5px;background:#0d141a;padding:11px}.signal-summary.buy{border-left:3px solid #43ad87}.signal-summary.sell{border-left:3px solid #cf706a}.signal-summary.no-trade{border-left:3px solid #67727a}
+.signal-banner{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.signal-banner strong{font-size:15px;letter-spacing:.2px}.signal-banner>span{font-size:9px;color:#99a6af}.new-signal-tag{font-size:8px;color:#fff;background:#a47436;border-radius:3px;padding:4px 6px}
+.signal-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-top:10px}.signal-facts>div{min-width:0}.signal-facts small{display:block;font-size:7px;letter-spacing:.55px;color:#71808b}.signal-facts b{display:block;font-size:10px;color:#c7d2d9;margin-top:3px;overflow-wrap:anywhere}
+.analysis-timeframes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px;margin-top:10px}.tf-card{min-width:0;padding:8px;border:1px solid #26323b;border-radius:4px;background:#10171d}.tf-card>div{display:flex;justify-content:space-between;gap:3px}.tf-card>div b{font-size:10px;color:#dde5e9}.tf-card>div span{font-size:7px;color:#778691;text-align:right}.tf-card>strong{display:block;font-size:9px;margin:7px 0 4px}.trend-bullish{color:#69c59e}.trend-bearish{color:#e18078}.trend-neutral{color:#a3abb0}.tf-card>small{display:block;font-size:8px;color:#84929c;margin-top:3px;overflow-wrap:anywhere}
+.analysis-lower{display:grid;grid-template-columns:1.5fr 1fr;gap:12px;margin-top:12px}.analysis-evidence,.analysis-score{border:1px solid #26323b;border-radius:4px;background:#0f161c;padding:10px}.analysis-evidence h3,.analysis-score h3{margin:0 0 7px;font-size:10px;color:#d5dfe5}.analysis-evidence p{font-size:8px;color:#8c9aa4;line-height:1.45;margin:6px 0}.analysis-evidence p b{color:#bdc8cf}
+.score-row{display:grid;grid-template-columns:1fr 24px;gap:3px 8px;align-items:center;margin:8px 0}.score-row span{font-size:8px;color:#8997a1}.score-row b{font-size:9px;text-align:right;color:#d3dde2}.score-row i{grid-column:1/-1;display:block;height:3px;background:#26323a;border-radius:5px;overflow:hidden}.score-row em{display:block;height:100%;background:#17a2c0;border-radius:5px}.analysis-note,.analysis-disclaimer{font-size:8px;line-height:1.45;color:#697782}.signal-history-wrap{margin-top:11px}.signal-history{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin-top:6px}.signal-history-row{display:flex;justify-content:space-between;gap:7px;padding:6px 7px;border:1px solid #222e36;border-radius:3px}.signal-history-row b,.signal-history-row small{display:block}.signal-history-row b,.signal-history-row strong{font-size:8px;color:#aebbc4}.signal-history-row small{margin-top:3px;font-size:7px;color:#6f7e89}.signal-history-row strong{align-self:center}.analysis-disclaimer{margin:9px 0 0}
+html[data-theme="light"] .monitor-toolbar{border-color:#e1e7eb}html[data-theme="light"] .monitor-toolbar b{color:#24343e}html[data-theme="light"] .monitor-toolbar select{background:#f6f8fa;color:#263540}
+html[data-theme="light"] .signal-summary,html[data-theme="light"] .tf-card,html[data-theme="light"] .analysis-evidence,html[data-theme="light"] .analysis-score{background:#f8fafb;border-color:#dfe6eb}
+html[data-theme="light"] .signal-banner strong,html[data-theme="light"] .signal-facts b,html[data-theme="light"] .analysis-evidence h3,html[data-theme="light"] .analysis-score h3,html[data-theme="light"] .tf-card>div b{color:#253640}
+html[data-theme="light"] .signal-history-row{border-color:#e1e7eb}html[data-theme="light"] .signal-history-row b,html[data-theme="light"] .signal-history-row strong{color:#3e515d}
+@media(max-width:900px){.analysis-timeframes{grid-template-columns:repeat(3,minmax(0,1fr))}.analysis-lower{grid-template-columns:1fr}}
+@media(max-width:560px){.monitor-toolbar{align-items:flex-start;flex-direction:column}.monitor-toolbar>div{flex-wrap:wrap}.signal-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.analysis-timeframes{grid-template-columns:repeat(2,minmax(0,1fr))}.signal-history{grid-template-columns:1fr}}
